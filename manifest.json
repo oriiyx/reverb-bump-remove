@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Reverb Bump Remover",
+  "version": "1.0.0",
+  "description": "Hides promoted \"Reverb Bump\" listings from Reverb search results.",
+  "content_scripts": [
+    {
+      "matches": ["https://reverb.com/*", "https://www.reverb.com/*"],
+      "css": ["content.css"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}

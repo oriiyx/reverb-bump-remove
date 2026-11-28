@@ -1,0 +1,7 @@
+/* Bumped listings link with a "bk" tracking token; organic ones do not. */
+li.rc-listing-grid__item:has(a.rc-listing-card__title-element[href*="?bk="]),
+li.rc-listing-grid__item:has(a.rc-listing-card__title-element[href*="&bk="]),
+/* Fallback: cards tagged by content.js from the "Reverb Bump" eyebrow label. */
+li.rc-listing-grid__item[data-reverb-bump="1"] {
+  display: none !important;
+}
